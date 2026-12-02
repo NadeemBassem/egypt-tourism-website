@@ -3,8 +3,10 @@
 <title>حجز الرحلات | مصر أرض الفراعنة</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
-<header><div class="logo">𓂀 مصر</div><button class="burger" aria-label="القائمة">☰</button><nav><ul><li><a href="index.html">الرئيسية</a></li><li><a href="sites.html">الأماكن الأثرية</a></li><li><a href="food.html">المأكولات</a></li><li><a href="destinations.html">الوجهات السياحية</a></li><li><a href="booking.html" class=active>حجز الرحلات</a></li></ul></nav></header>
-<div class="hero small"><div class="sun"></div><div class="pyramid p1"></div><div class="pyramid p2"></div><div class="pyramid p3"></div><div class="hieroglyph">𓂀 𓆣 𓋹 𓇳</div><h1>احجز رحلتك</h1><p>خطوات بسيطة لرحلة العمر.</p></div>
+<div id="progress"></div>
+<div id="splash"><canvas id="splashCanvas"></canvas><div class="splash-inner"><div class="ring"><span>𓂀</span></div><h1>مصر</h1><p id="splashText">أرض الفراعنة</p><div class="bar"><i></i></div><small id="count">10</small></div></div>
+<header><div class="logo">𓂀 مصر</div><button class="burger" aria-label="القائمة">☰</button><nav><ul><li><a href="index.html">الرئيسية</a></li><li><a href="sites.html">الأماكن الأثرية</a></li><li><a href="food.html">المأكولات</a></li><li><a href="destinations.html">الوجهات السياحية</a></li><li><a href="booking.html" class="active">حجز الرحلات</a></li></ul></nav></header>
+<div class="hero small" style="background-image:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.88)),url(luxor.jpg);background-size:cover;background-position:center"><canvas class="dust"></canvas><div class="sun"></div><div class="pyramid p1"></div><div class="pyramid p2"></div><div class="pyramid p3"></div><div class="hieroglyph">𓂀 𓆣 𓋹 𓇳</div><h1>احجز رحلتك</h1><p class="type" data-text="خطوات بسيطة لرحلة العمر."></p></div>
 <section><h2>احجز رحلتك</h2><p class="lead">أدخل بياناتك وتفاصيل الرحلة وسيظهر السعر التقديري أثناء الكتابة. هذا النموذج تجريبي ولا يرسل بيانات لأي خادم.</p>
 <form id="bookForm" novalidate>
 <fieldset><legend>1. بيانات المسافر</legend><div class="row">
@@ -29,5 +31,8 @@
 <label class="checks"><span><input type="checkbox" name="terms"> أوافق على شروط الحجز وسياسة الإلغاء</span></label>
 <button class="btn" type="submit">تأكيد الحجز</button></form></section>
 <div class="modal" id="modal"><div><div class="big">𓋹</div><h2>تم استلام طلبك</h2><p>شكرًا <b id="mname"></b>!<br>رقم الحجز: <b id="ref"></b><br>الإجمالي التقديري: <b id="mtotal"></b></p><br><button class="btn" id="close">إغلاق</button></div></div>
-<footer>𓋹 مصر أرض الحضارة والتاريخ 𓋹<br>موقع تعريفي بالسياحة في مصر - <a href="credits.html">مصادر الصور</a></footer>
+
+<div class="marquee"><div>𓂀 𓆣 𓋹 𓇳 𓃭 𓅓 𓊖 𓉐 𓂀 𓆣 𓋹 𓇳 𓃭 𓅓 𓊖 𓉐 𓂀 𓆣 𓋹 𓇳 𓃭 𓅓 𓊖 𓉐</div></div>
+<footer>𓋹 مصر أرض الحضارة والتاريخ 𓋹<br>موقع تعريفي بالسياحة في مصر</footer>
+<div class="modal" id="info"><div class="mbox"><button class="x" id="infoClose" aria-label="إغلاق">✕</button><div class="mimg" id="infoImg"></div><h2 id="infoTitle"></h2><p id="infoText"></p><ul id="infoFacts"></ul><a class="btn" id="infoBook" href="booking.html" style="display:none">احجز هذه الوجهة</a></div></div>
 <button id="top" aria-label="للأعلى">▲</button><script src="main.js"></script></body></html>
