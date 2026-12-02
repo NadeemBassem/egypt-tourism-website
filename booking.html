@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حجز الرحلات | مصر أرض الفراعنة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">𓂀 مصر</div><button class="burger" aria-label="القائمة">☰</button><nav><ul><li><a href="index.html">الرئيسية</a></li><li><a href="sites.html">الأماكن الأثرية</a></li><li><a href="food.html">المأكولات</a></li><li><a href="destinations.html">الوجهات السياحية</a></li><li><a href="booking.html" class=active>حجز الرحلات</a></li></ul></nav></header>
+<div class="hero small"><div class="sun"></div><div class="pyramid p1"></div><div class="pyramid p2"></div><div class="pyramid p3"></div><div class="hieroglyph">𓂀 𓆣 𓋹 𓇳</div><h1>احجز رحلتك</h1><p>خطوات بسيطة لرحلة العمر.</p></div>
+<section><h2>احجز رحلتك</h2><p class="lead">أدخل بياناتك وتفاصيل الرحلة وسيظهر السعر التقديري أثناء الكتابة. هذا النموذج تجريبي ولا يرسل بيانات لأي خادم.</p>
+<form id="bookForm" novalidate>
+<fieldset><legend>1. بيانات المسافر</legend><div class="row">
+<div><label>الاسم الكامل *</label><input name="fullname" placeholder="مثال: أحمد محمد"><div class="err"></div></div>
+<div><label>البريد الإلكتروني *</label><input type="email" name="email" placeholder="name@example.com"><div class="err"></div></div>
+<div><label>رقم الهاتف *</label><input name="phone" placeholder="+20 10 0000 0000"><div class="err"></div></div>
+<div><label>الجنسية *</label><input name="country" placeholder="مصري"><div class="err"></div></div></div></fieldset>
+<fieldset><legend>2. تفاصيل الرحلة</legend><div class="row">
+<div><label>الوجهة *</label><select name="dest"><option value="">اختر...</option><option value="cairo">القاهرة والأهرامات</option><option value="luxor">الأقصر</option><option value="aswan">أسوان وأبو سمبل</option><option value="alex">الإسكندرية</option><option value="sharm">شرم الشيخ</option><option value="siwa">واحة سيوة</option><option value="hurghada">الغردقة</option><option value="nile">رحلة نيلية أقصر-أسوان</option></select><div class="err"></div></div>
+<div><label>فئة الإقامة</label><select name="cls"><option value="eco">اقتصادية</option><option value="comfort">مريحة (4 نجوم)</option><option value="lux">فاخرة (5 نجوم)</option></select><div class="err"></div></div>
+<div><label>تاريخ السفر *</label><input type="date" name="depart"><div class="err"></div></div>
+<div><label>تاريخ العودة *</label><input type="date" name="ret"><div class="err"></div></div>
+<div><label>عدد البالغين *</label><input type="number" name="adults" min="1" max="20" value="2"><div class="err"></div></div>
+<div><label>عدد الأطفال</label><input type="number" name="kids" min="0" max="10" value="0"><div class="err"></div></div></div></fieldset>
+<fieldset><legend>3. خدمات إضافية</legend><div class="checks">
+<label><input type="checkbox" name="extra" data-p="400"> نقل من وإلى المطار</label>
+<label><input type="checkbox" name="extra" data-p="600"> مرشد سياحي</label>
+<label><input type="checkbox" name="extra" data-p="350"> وجبات إضافية</label>
+<label><input type="checkbox" name="extra" data-p="500"> تأمين سفر</label></div>
+<div class="row"><div><label>ملاحظات خاصة</label><textarea name="notes" rows="3" placeholder="حساسية، احتياجات خاصة، مناسبة..."></textarea></div></div></fieldset>
+<div class="summary" id="sum"></div>
+<label class="checks"><span><input type="checkbox" name="terms"> أوافق على شروط الحجز وسياسة الإلغاء</span></label>
+<button class="btn" type="submit">تأكيد الحجز</button></form></section>
+<div class="modal" id="modal"><div><div class="big">𓋹</div><h2>تم استلام طلبك</h2><p>شكرًا <b id="mname"></b>!<br>رقم الحجز: <b id="ref"></b><br>الإجمالي التقديري: <b id="mtotal"></b></p><br><button class="btn" id="close">إغلاق</button></div></div>
+<footer>𓋹 مصر أرض الحضارة والتاريخ 𓋹<br>موقع تعريفي بالسياحة في مصر - <a href="credits.html">مصادر الصور</a></footer>
+<button id="top" aria-label="للأعلى">▲</button><script src="main.js"></script></body></html>
